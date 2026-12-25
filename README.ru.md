@@ -1,6 +1,6 @@
 <p align="center"><img src="docs/cover.svg" width="100%" alt="Workflow Sketch — чертёжный стол для блок-схем"></p>
 
-**[Открыть приложение онлайн →](https://oncillaa.github.io/apps/workflow-sketch/)** · [Скачать](https://github.com/Oncillaa/workflow-sketch/releases)
+**[Открыть приложение онлайн →](https://oncillaa.github.io/apps/workflow-sketch/)** · [Скачать](https://github.com/Oncillaa/workflow-sketch/releases) · [Все 15 без установки](https://github.com/Oncillaa/oncilla-offline-studio/releases/tag/v1.1.0)
 
 # Workflow Sketch
 

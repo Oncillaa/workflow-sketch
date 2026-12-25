@@ -1,6 +1,6 @@
 <p align="center"><img src="docs/cover.svg" width="100%" alt="Workflow Sketch: a visual process design instrument"></p>
 
-**[Open the app online →](https://oncillaa.github.io/apps/workflow-sketch/)** · [Downloads](https://github.com/Oncillaa/workflow-sketch/releases)
+**[Open the app online →](https://oncillaa.github.io/apps/workflow-sketch/)** · [Downloads](https://github.com/Oncillaa/workflow-sketch/releases) · [All 15 portable tools](https://github.com/Oncillaa/oncilla-offline-studio/releases/tag/v1.1.0)
 
 # Workflow Sketch
 
