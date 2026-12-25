@@ -1,5 +1,7 @@
 <p align="center"><img src="docs/cover.svg" width="100%" alt="Workflow Sketch: a visual process design instrument"></p>
 
+**[Open the app online →](https://oncillaa.github.io/apps/workflow-sketch/)** · [Downloads](https://github.com/Oncillaa/workflow-sketch/releases)
+
 # Workflow Sketch
 
 Draw a small, directed workflow without signing up for a diagramming service. Use four node types, move steps directly or by coordinates, annotate decisions, and export a figure or its editable source. **No runtime dependencies, credentials, telemetry or external APIs.**

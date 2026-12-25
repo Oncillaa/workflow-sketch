@@ -1,5 +1,7 @@
 <p align="center"><img src="docs/cover.svg" width="100%" alt="Workflow Sketch — чертёжный стол для блок-схем"></p>
 
+**[Открыть приложение онлайн →](https://oncillaa.github.io/apps/workflow-sketch/)** · [Скачать](https://github.com/Oncillaa/workflow-sketch/releases)
+
 # Workflow Sketch
 
 Нарисуй процесс: где он начинается, какие шаги нужны, кто принимает решение и что делать, если проверка не пройдена. Работа идёт **в браузере, без аккаунта, API-ключа и отправки схемы на сервер**.
