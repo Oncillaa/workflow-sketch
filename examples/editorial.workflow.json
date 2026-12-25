@@ -1,0 +1,92 @@
+{
+  "format": "workflow-sketch.v1",
+  "title": "Editorial handoff",
+  "nodes": [
+    {
+      "id": "n1",
+      "kind": "start",
+      "label": "Request arrives",
+      "note": "Capture the goal and constraints.",
+      "x": 96,
+      "y": 110
+    },
+    {
+      "id": "n2",
+      "kind": "action",
+      "label": "Draft the brief",
+      "note": "Gather context, references and mockups.",
+      "x": 372,
+      "y": 110
+    },
+    {
+      "id": "n3",
+      "kind": "decision",
+      "label": "Ready to ship?",
+      "note": "Check whether the goal and next action are clear.",
+      "x": 648,
+      "y": 110
+    },
+    {
+      "id": "n4",
+      "kind": "action",
+      "label": "Publish update",
+      "note": "Publish the agreed version.",
+      "x": 924,
+      "y": 110
+    },
+    {
+      "id": "n5",
+      "kind": "end",
+      "label": "Close request",
+      "note": "Save the link and outcome.",
+      "x": 924,
+      "y": 310
+    },
+    {
+      "id": "n6",
+      "kind": "action",
+      "label": "Revise the draft",
+      "note": "Resolve feedback and return to the check.",
+      "x": 648,
+      "y": 310
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "n1",
+      "to": "n2",
+      "label": ""
+    },
+    {
+      "id": "e2",
+      "from": "n2",
+      "to": "n3",
+      "label": ""
+    },
+    {
+      "id": "e3",
+      "from": "n3",
+      "to": "n4",
+      "label": "Yes"
+    },
+    {
+      "id": "e4",
+      "from": "n4",
+      "to": "n5",
+      "label": ""
+    },
+    {
+      "id": "e5",
+      "from": "n3",
+      "to": "n6",
+      "label": "No"
+    },
+    {
+      "id": "e6",
+      "from": "n6",
+      "to": "n2",
+      "label": "Retry"
+    }
+  ]
+}
